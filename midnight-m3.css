@@ -259,6 +259,69 @@
   border-radius: 0.75rem;
 }
 
+:root.theme-dark #results.only_template_images #urls,
+:root.theme-auto #results.only_template_images #urls {
+  display: block !important;
+  column-count: 2 !important;
+  column-gap: 0.5rem;
+}
+
+@media screen and (min-width: 50em) {
+  :root.theme-dark #results.only_template_images #urls,
+  :root.theme-auto #results.only_template_images #urls {
+    column-count: 4 !important;
+  }
+}
+
+:root.theme-dark #results.only_template_images .result-images,
+:root.theme-auto #results.only_template_images .result-images {
+  display: inline-block;
+  break-inside: avoid;
+  width: 100%;
+  height: auto;
+  margin: 0 0 0.5rem 0;
+  padding: 0;
+  background: var(--color-result-background);
+  border-radius: 0.75rem;
+  overflow: hidden;
+}
+
+:root.theme-dark #results.only_template_images .result-images > a,
+:root.theme-auto #results.only_template_images .result-images > a {
+  display: block;
+}
+
+:root.theme-dark #results.only_template_images .result-images img,
+:root.theme-auto #results.only_template_images .result-images img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: unset;
+}
+
+:root.theme-dark #results.only_template_images .result-images .image_resolution,
+:root.theme-auto #results.only_template_images .result-images .image_resolution {
+  display: none;
+}
+
+:root.theme-dark #results.only_template_images .result-images .title,
+:root.theme-auto #results.only_template_images .result-images .title,
+:root.theme-dark #results.only_template_images .result-images .source,
+:root.theme-auto #results.only_template_images .result-images .source {
+  position: static;
+  padding: 0.35rem 0.6rem 0 0.6rem;
+}
+
+:root.theme-dark #results.only_template_images .result-images .source,
+:root.theme-auto #results.only_template_images .result-images .source {
+  padding-bottom: 0.5rem;
+}
+
+:root.theme-dark .result-images img,
+:root.theme-auto .result-images img {
+  border-radius: 0.75rem;
+}
+
 /*
  * Mobile tweaks (same breakpoints SearXNG's own LESS uses:
  * @phone: 50em, @small-phone: 35em) — bigger tap targets, no
