@@ -1,0 +1,310 @@
+/*
+ *Material 3 inspired "Midnight" palette for SearXNG's built-in `simple` theme.
+ *Applies to .theme-dark / .theme-black / theme-auto (prefers-color-scheme: dark)
+ */
+
+@media (prefers-color-scheme: dark) {
+  :root.theme-auto {
+    --color-base-font: #e9edf5;
+    --color-base-font-rgb: 226, 226, 233;
+    --color-base-background: #000000;
+    --color-base-background-mobile: #000000;
+    --color-url-font: #4d9fff;
+    --color-url-visited-font: #7c9cff;
+
+    --color-header-background: #04070c;
+    --color-header-border: #1e3a5f;
+    --color-footer-background: #04070c;
+    --color-footer-border: #1e3a5f;
+
+    --color-sidebar-border: #1e3a5f;
+    --color-sidebar-font: #e9edf5;
+    --color-sidebar-background: #0a0e16;
+
+    --color-backtotop-font: #4d9fff;
+    --color-backtotop-border: #1e3a5f;
+    --color-backtotop-background: #0a0f18;
+
+    --color-btn-background: #2f6fed;
+    --color-btn-font: #ffffff;
+    --color-show-btn-background: #142033;
+    --color-show-btn-font: #e9edf5;
+
+    --color-search-border: #2f4f7a;
+    --color-search-shadow: 0 2px 10px rgb(0 0 0 / 35%);
+    --color-search-background: #0a0e16;
+    --color-search-font: #e9edf5;
+    --color-search-background-hover: #2f6fed;
+
+    --color-error: #ff6b6b;
+    --color-error-background: #2a0808;
+    --color-warning: #ffd166;
+    --color-warning-background: #2a1f04;
+    --color-success: #4ee08a;
+    --color-success-background: #06280f;
+
+    --color-categories-item-selected-font: #4d9fff;
+    --color-categories-item-border-selected: #2f6fed;
+
+    --color-autocomplete-font: #e9edf5;
+    --color-autocomplete-border: #2f4f7a;
+    --color-autocomplete-shadow: 0 2px 10px rgb(0 0 0 / 35%);
+    --color-autocomplete-background: #0a0e16;
+    --color-autocomplete-background-hover: #0d1420;
+
+    --color-answer-font: #e9edf5;
+    --color-answer-background: #0a0e16;
+    --color-result-keyvalue-col-table: #04070c;
+    --color-result-keyvalue-odd: #04070c;
+    --color-result-keyvalue-even: #0a0e16;
+
+    --color-result-background: #0a0e16;
+    --color-result-border: #1e3a5f;
+    --color-result-url-font: #e9edf5;
+    --color-result-vim-selected: #0d1420cc;
+    --color-result-vim-arrow: #4d9fff;
+    --color-result-description-highlight-font: #ffffff;
+    --color-result-link-font: #4d9fff;
+    --color-result-link-font-highlight: #7c9cff;
+    --color-result-link-visited-font: #7c9cff;
+    --color-result-publishdate-font: #8a95a8;
+    --color-result-engines-font: #8a95a8;
+    --color-result-search-url-border: #1e3a5f;
+    --color-result-search-url-font: #e9edf5;
+
+    --color-result-image-span-font: #e9edf5;
+    --color-result-image-span-font-selected: #ffffff;
+    --color-result-image-background: #0a0e16;
+
+    --color-settings-tr-hover: #0d1420;
+    --color-settings-engine-description-font: #8a95a8;
+    --color-settings-table-group-background: #0a0e1633;
+
+    --color-result-detail-font: #e9edf5;
+    --color-result-detail-label-font: #8a95a8;
+    --color-result-detail-background: #04070c;
+    --color-result-detail-hr: #1e3a5f;
+    --color-result-detail-link: #4d9fff;
+    --color-result-detail-loader-border: rgb(255 255 255 / 20%);
+    --color-result-detail-loader-borderleft: rgb(0 0 0 / 0%);
+
+    --color-toolkit-badge-font: #ffffff;
+    --color-toolkit-badge-background: #2f6fed;
+    --color-toolkit-kbd-font: #ffffff;
+    --color-toolkit-kbd-background: #2f6fed;
+    --color-toolkit-dialog-border: #1e3a5f;
+    --color-toolkit-dialog-background: #04070c;
+    --color-toolkit-tabs-label-border: #04070c;
+    --color-toolkit-tabs-section-border: #1e3a5f;
+    --color-toolkit-select-background: #0d1420;
+    --color-toolkit-select-border: #2f4f7a;
+    --color-toolkit-select-background-hover: #1e3a5f;
+    --color-toolkit-input-text-font: #e9edf5;
+    --color-toolkit-checkbox-onoff-off-background: #0d1420;
+    --color-toolkit-checkbox-onoff-on-background: #0d1420;
+    --color-toolkit-checkbox-onoff-on-mark-background: #2f6fed;
+    --color-toolkit-checkbox-onoff-on-mark-color: #ffffff;
+    --color-toolkit-checkbox-onoff-off-mark-background: #4a5568;
+    --color-toolkit-checkbox-onoff-off-mark-color: #ffffff;
+    --color-toolkit-checkbox-label-background: #04070c;
+    --color-toolkit-checkbox-label-border: #1e3a5f;
+    --color-toolkit-checkbox-input-border: #4d9fff;
+    --color-toolkit-engine-tooltip-border: #1e3a5f;
+    --color-toolkit-engine-tooltip-background: #04070c;
+    --color-toolkit-loader-border: rgb(255 255 255 / 20%);
+    --color-toolkit-loader-borderleft: rgb(0 0 0 / 0%);
+    --color-doc-code: #7c9cff;
+    --color-doc-code-background: #0d1420;
+
+    --color-bar-chart-primary: #4d9fff;
+    --color-bar-chart-secondary: #7c9cff;
+    --color-image-resolution-background: rgb(0 0 0 / 55%);
+    --color-image-resolution-font: #e9edf5;
+    --color-loading-indicator: rgb(255 255 255 / 15%);
+    --color-loading-indicator-gap: #4d9fff;
+    --color-line-number: #8a95a8;
+    --color-favicon-background-color: #0d1420;
+    --color-favicon-border-color: #1e3a5f;
+  }
+}
+
+:root.theme-dark,
+:root.theme-black {
+  --color-base-font: #e9edf5;
+  --color-base-font-rgb: 226, 226, 233;
+  --color-base-background: #000000;
+  --color-base-background-mobile: #000000;
+  --color-url-font: #4d9fff;
+  --color-url-visited-font: #7c9cff;
+  --color-header-background: #04070c;
+  --color-header-border: #1e3a5f;
+  --color-footer-background: #04070c;
+  --color-footer-border: #1e3a5f;
+  --color-sidebar-border: #1e3a5f;
+  --color-sidebar-font: #e9edf5;
+  --color-sidebar-background: #0a0e16;
+  --color-backtotop-font: #4d9fff;
+  --color-backtotop-border: #1e3a5f;
+  --color-backtotop-background: #0a0f18;
+  --color-btn-background: #2f6fed;
+  --color-btn-font: #ffffff;
+  --color-show-btn-background: #142033;
+  --color-show-btn-font: #e9edf5;
+  --color-search-border: #2f4f7a;
+  --color-search-shadow: 0 2px 10px rgb(0 0 0 / 35%);
+  --color-search-background: #0a0e16;
+  --color-search-font: #e9edf5;
+  --color-search-background-hover: #2f6fed;
+  --color-error: #ff6b6b;
+  --color-error-background: #2a0808;
+  --color-warning: #ffd166;
+  --color-warning-background: #2a1f04;
+  --color-success: #4ee08a;
+  --color-success-background: #06280f;
+  --color-categories-item-selected-font: #4d9fff;
+  --color-categories-item-border-selected: #2f6fed;
+  --color-autocomplete-font: #e9edf5;
+  --color-autocomplete-border: #2f4f7a;
+  --color-autocomplete-shadow: 0 2px 10px rgb(0 0 0 / 35%);
+  --color-autocomplete-background: #0a0e16;
+  --color-autocomplete-background-hover: #0d1420;
+  --color-answer-font: #e9edf5;
+  --color-answer-background: #0a0e16;
+  --color-result-keyvalue-col-table: #04070c;
+  --color-result-keyvalue-odd: #04070c;
+  --color-result-keyvalue-even: #0a0e16;
+  --color-result-background: #0a0e16;
+  --color-result-border: #1e3a5f;
+  --color-result-url-font: #e9edf5;
+  --color-result-vim-selected: #0d1420cc;
+  --color-result-vim-arrow: #4d9fff;
+  --color-result-description-highlight-font: #ffffff;
+  --color-result-link-font: #4d9fff;
+  --color-result-link-font-highlight: #7c9cff;
+  --color-result-link-visited-font: #7c9cff;
+  --color-result-publishdate-font: #8a95a8;
+  --color-result-engines-font: #8a95a8;
+  --color-result-search-url-border: #1e3a5f;
+  --color-result-search-url-font: #e9edf5;
+  --color-result-image-span-font: #e9edf5;
+  --color-result-image-span-font-selected: #ffffff;
+  --color-result-image-background: #0a0e16;
+  --color-settings-tr-hover: #0d1420;
+  --color-settings-engine-description-font: #8a95a8;
+  --color-settings-table-group-background: #0a0e1633;
+  --color-result-detail-font: #e9edf5;
+  --color-result-detail-label-font: #8a95a8;
+  --color-result-detail-background: #04070c;
+  --color-result-detail-hr: #1e3a5f;
+  --color-result-detail-link: #4d9fff;
+  --color-result-detail-loader-border: rgb(255 255 255 / 20%);
+  --color-result-detail-loader-borderleft: rgb(0 0 0 / 0%);
+  --color-toolkit-badge-font: #ffffff;
+  --color-toolkit-badge-background: #2f6fed;
+  --color-toolkit-kbd-font: #ffffff;
+  --color-toolkit-kbd-background: #2f6fed;
+  --color-toolkit-dialog-border: #1e3a5f;
+  --color-toolkit-dialog-background: #04070c;
+  --color-toolkit-tabs-label-border: #04070c;
+  --color-toolkit-tabs-section-border: #1e3a5f;
+  --color-toolkit-select-background: #0d1420;
+  --color-toolkit-select-border: #2f4f7a;
+  --color-toolkit-select-background-hover: #1e3a5f;
+  --color-toolkit-input-text-font: #e9edf5;
+  --color-toolkit-checkbox-onoff-off-background: #0d1420;
+  --color-toolkit-checkbox-onoff-on-background: #0d1420;
+  --color-toolkit-checkbox-onoff-on-mark-background: #2f6fed;
+  --color-toolkit-checkbox-onoff-on-mark-color: #ffffff;
+  --color-toolkit-checkbox-onoff-off-mark-background: #4a5568;
+  --color-toolkit-checkbox-onoff-off-mark-color: #ffffff;
+  --color-toolkit-checkbox-label-background: #04070c;
+  --color-toolkit-checkbox-label-border: #1e3a5f;
+  --color-toolkit-checkbox-input-border: #4d9fff;
+  --color-toolkit-engine-tooltip-border: #1e3a5f;
+  --color-toolkit-engine-tooltip-background: #04070c;
+  --color-toolkit-loader-border: rgb(255 255 255 / 20%);
+  --color-toolkit-loader-borderleft: rgb(0 0 0 / 0%);
+  --color-doc-code: #7c9cff;
+  --color-doc-code-background: #0d1420;
+  --color-bar-chart-primary: #4d9fff;
+  --color-bar-chart-secondary: #7c9cff;
+  --color-image-resolution-background: rgb(0 0 0 / 55%);
+  --color-image-resolution-font: #e9edf5;
+  --color-loading-indicator: rgb(255 255 255 / 15%);
+  --color-loading-indicator-gap: #4d9fff;
+  --color-line-number: #8a95a8;
+  --color-favicon-background-color: #0d1420;
+  --color-favicon-border-color: #1e3a5f;
+}
+
+:root.theme-black {
+  --color-base-background: #000000;
+  --color-base-background-mobile: #000000;
+  --color-header-background: #000000;
+  --color-footer-background: #000000;
+  --color-sidebar-background: #000000;
+}
+
+:root.theme-dark #q,
+:root.theme-dark #send_search,
+:root.theme-auto #q,
+:root.theme-auto #send_search {
+  border-radius: 1.25rem;
+}
+
+:root.theme-dark .result,
+:root.theme-auto .result,
+:root.theme-dark .dialog-modal,
+:root.theme-auto .dialog-modal {
+  border-radius: 0.75rem;
+}
+
+/*
+ * Mobile tweaks (same breakpoints SearXNG's own LESS uses:
+ * @phone: 50em, @small-phone: 35em) — bigger tap targets, no
+ * accidental horizontal scroll, iOS-safe input sizing, notch padding.
+ */
+html,
+body {
+  overflow-x: hidden; /* guard rail against stray wide elements causing sideways scroll on phones */
+}
+
+@media screen and (max-width: 50em) {
+  #q {
+    font-size: 16px; /* iOS Safari zooms in on focus below 16px */
+    min-height: 3rem;
+  }
+
+  /* Touch targets on real action buttons only */
+  #send_search,
+  .btn {
+    min-height: 2.75rem; /* M3 minimum touch target ~48dp */
+  }
+
+  .checkbox_container label,
+  .value {
+    min-height: 2.5rem;
+  }
+
+  #backToTop {
+    width: 3rem;
+    height: 3rem;
+  }
+
+  header,
+  footer {
+    padding-left: max(0.75rem, env(safe-area-inset-left));
+    padding-right: max(0.75rem, env(safe-area-inset-right));
+  }
+
+  footer {
+    padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+  }
+}
+
+@media screen and (max-width: 35em) {
+  #search {
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+  }
+}
