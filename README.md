@@ -6,6 +6,14 @@ reads so it survives image upgrades. Also includes a few mobile
 touch-ups — bigger tap targets, no iOS auto-zoom on the search box,
 safe-area padding for notches, no stray sideways scroll.
 
+**Mobile:**
+
+<p align="center">
+  <img src="screenshots/general.jpg" width="280" alt="General search results on mobile">
+  &nbsp;&nbsp;
+  <img src="screenshots/images.jpg" width="280" alt="Image search results on mobile">
+</p>
+
 ## New install
 
 Use `docker-compose.yml` as-is (it's a full `core` + `valkey` + `caddy`
